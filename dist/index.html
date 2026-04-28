@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>film_project</title>
+  <script type="module" crossorigin src="/assets/index-B1Nk_LVC.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-BGCdiTrJ.css">
+</head>
+
+<body>
+  <!-- head -->
+  <header class="bg-head">
+    <div class="container">
+      <div class="box">
+        <div class="logo"><img src="data:image/png;base64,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" alt=""></div>
+        <p>Афиша</p>
+        <p>Медиа</p>
+        <p>Фильмы</p>
+        <p>Актёры</p>
+        <p>Новости</p>
+        <p>Подборки</p>
+        <p>Категории</p>
+        <div class="search"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADcAAAA0CAYAAAAuT6DoAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAOdEVYdFNvZnR3YXJlAEZpZ21hnrGWYwAAAsJJREFUeAHtms9rE0EUx7+blKrRQEBLraAmh1bwVOqPa3LVCq2g2J4SoT0EvOjdGvoPpLeCFSQ3ix5y8Mc1PQclehCMh66IqTWCgWikYhnfmySllqZZZMZmhv3A2yVkWvrp2/fmJYyDXRBCROiWpEhQjFJE0Xu4FCWKvOM4OU8/QWKTFN+EWaxSJLuJLQizyXQSywg7yLadnJZYim4PYQ9XqQ7zbblV9GbT+FdqFLFgK2sp2MVBis8BukzAThIsF4WdjDrcXmApAViML2cqvpyp+HKmYrVcHzTy8m0dz1a+Yq36S74ejh7C9KVBDA0cwP9Ay4SyVt3A/KKLVyQXDvXh+EA/woeD8jUzHj+K28lT9F4QOlEux2Lp+Xf8qzGXjmLsbHjrvXpjE8vP17H0pEJZDGFx7oxeQaGYiVuvKd6IypeNjmueFqri4o2iuP/4k9CJ0oZSKNZkfc1eO0F11d9x3Xj8mIzlF+sym7pQKidrjGqLa6obV2hN/ccmVoo16EKp3PsPDQyfDnla265FrlFdKJU7Qs3hu8fHjLOmG6VyvH9xJrzUUZmyzJzb1k1Vo1QucSEiM/KI2n03srmP8p8xZooc/6Hx8xE8oH2MJ5NO8D7H9cldVSfKx6+76RgqtInzhMLj19TlQYxQk6k3fqPs/pTi7UmlorGZMFrGL340OTu8j+2Ex7HZ60Nba2Yoe7oyqGVw5r3uTvIkpilrZbchmwdLjdDgzGPX9pGLBRktgmKfWaIRTNcopvUjjxdmWhnjDHLGp+gjkSr2XY5pCzpQi/+Ns6n4cqbiy5mKL2cqLOfCTkosV4KduCxXgJ3kefziE3p8yCYCe3Adx4kF6MJfHN6EXWT4Irsln5Oi2wLsILPr+Ut6RO8Js8nuqU0LUqJ5ONMk+PDr5E4XZy9JNM+FRdE8CtxruGhuYwWKXKt3/MUf6W5H1KALbaAAAAAASUVORK5CYII=" alt=""></div>
+        <div class="profile"><img src="/assets/profile-CZRsPfbS.png" alt=""></div>
+      </div>
+    </div>
+  </header>
+  <!-- --------------------------------------------------------- -->
+  <main class="devider">
+    <div class="container">
+      <div class="film-main">
+        <div class="right-main">
+          <div class="top-right">
+            <p class="grey">Главная ></p>
+            <p class="grey">Фильмы ></p>
+            <p>Побег из Претории</p>
+          </div>
+
+          <div class="title-film">
+
+            <h1 class="movie-title">Побег из Претории</h1>
+            <p class="text-right">Escape from Pretoria</p>
+
+          </div>
+          <img src="/assets/%D0%A0%D0%B5%D0%B9%D1%82%D0%B8%D0%BD%D0%B3-Cne7ShUq.png" alt="">
+
+          <p class="film-about">Двое борцов за свободу отбывают срок в одной из самых строгих тюрем мира — в «Претории».
+            Вместе с другими
+            узниками они планируют дерзкий и опасный побег. Но придумать план — это только первый шаг. Шаг второй —
+            реализация плана.</p>
+
+          <div class="share">
+            <button class="btn-share"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAOdEVYdFNvZnR3YXJlAEZpZ21hnrGWYwAAAP9JREFUeAGlVIENgjAQLMYBGAE3cASZRJxAnQBGcAPYwBFwA0bADWSDeh+P5E1oKe0lF77t9/j/fmsMYa29gh+yBQsTC2yu7A89+KQ9gmcTA2zsJDI1PlJQMGyOloLjwnzDEghqEwqXINcKroeXwSeofCpVhtZbhhBB+uUsg2UpbkmCyr9Q0Y462p2JQJZlb/AA88Ip6YRjtKAS7vApwRyskgWXkCQoJ4/PwOEjWpCH0sNswQkspa7aYUvb1KptGpdjSGOfVKv0rsZeTVml13NK0vtPMTRCRjU/DnJDcrOCvbKlPjn+PKk5sV/g3RuRI5L57ZMHtjWpYEqj99IH4AslplN5fYhG3wAAAABJRU5ErkJggg==" alt=""> <a href="#">Смотреть
+                трейлер</a></button>
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALMAAAARCAYAAACWwJ0WAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAOdEVYdFNvZnR3YXJlAEZpZ21hnrGWYwAAA0BJREFUeAHtWi134kAUvfRUIJHISCQSGYmsrESu2/6E/oSuWxlZiVwZiazE7UhkJY59N/OGDCGhlG07j57cc16TeTOcvkwu72sAeiTFbrcbiQzR478xwDcBSdE1NxgMXmEMYm8ul5lIILITOwv0uBi3uHIIKUiIHDUp2taQzCshywoGoETOcUVQm8ciW5GSDoIOxJKjuNUQN4E3chOME30ml+DtqN+ED0VzW9GvkQhixxTeuz3D27htWROeby73tPcF6TGJ7tcqWySE7M1CLss2csrcHH6fA6bqIGj3HxgBPTM39k7HTqTQ+xnqTd/rNZwvVB8eKBVoI72EO7Emh7ezFCH5LZB5HG7E9mfYQCaykPdbxl94GdPWWct68sBUrk8yu2ic0ZOph2NInrR8Jo/uS6QFNzqOGNx0ykj1pV656U5kjh5dcPCEvtOIR0LTUXURllFuCUO41dzHwT8IUXk7eG92AFlHck91+JoyZEcF31bHtCuH/xLyJWQi9yIFPfepAvEroP8/a9GH/TxI5RKA73KkkqHF1gbMFdWhACxRpw4z2eAjkurLiD1bAVsIKUco8jaaL1PvkB4Z6nQuRtAx90xJ5hx1jXQOzJH5hn805wy5LwlAjzaO1vH+B+qHfTHY7qLdTZs4TuqR34GURCZKvA8fWiuJ43kQ+Svy89K5m0jP/CdU1CTvfTQ3xGHulKUO2y0gcbOGjuPUJAlw8NGsaOiDLqmdmjKemwN/RooZiPpw6dyezFr0dVXWJMoSteerOhqJCd1sZTFMs2XEAibXVlOG9EVqBUYyRsBm5yXo2tqKCXBud6LEx+OXXp8unTs6AdSChLlx/GDV6VTUlhvFeiSC2PMol9+hcFL7ctTdjFWjb76Q8SMSQ+2uYMGeGFHvftyxZG2onXiAoxNAhg/tbuTwrblhNMfOR4Ga0Ew3sjf6vJ8JB29jRWYlbleonMBGIWgWWjAzQnR5aKYWZg5Jmmg9zj5FCp17gg2UqNOdrlO00Gqix7FitylEXZ+8Y4mDj3IpD8jexNX/0ChqGZ46kaoOUBL3cfewmmboXjK9CHtJx+Us/lCrDVf/QyPdaJM53AmYJIfu5VUQt0ePb41/8AFyeP9UthEAAAAASUVORK5CYII=" alt="">
+          </div>
+        </div>
+
+
+        <!-- ---------------------------------- -->
+        <div class="left-main">
+          <div class="poster"><img src="/assets/poster-CrvPj7kh.png" alt=""></div>
+        </div>
+      </div>
+
+      <section class="status">
+        <img src="data:image/png;base64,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" alt="">
+        <img src="data:image/png;base64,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" alt="">
+      </section>
+
+      <main>
+        <div class="container">
+          <div class="section-1">
+            <div class="data_film">
+
+              <div class="data-right">
+                <p class="e1">Год:</p>
+                <p class="e1">Страна:</p>
+                <p class="e1">Слоган:</p>
+                <p class="e1">Режиссер:</p>
+                <p class="e1">Сценарий:</p>
+                <p class="e1">Продюсер:</p>
+                <p class="e1">Оператор:</p>
+                <p class="e1">Композитор:</p>
+              </div>
+
+              <div class="data-left">
+                <a class="e2">2020</a>
+                <a class="e2">Великобритания, Австралия</a>
+                <a class="e2">«Подбери ключ к свободе»</a>
+                <a class="e2">Фрэнсис Аннан</a>
+                <a class="e2">Фрэнсис Аннан, Л.Х. Адамс, Кэрол Гриффитс, ...</a>
+                <a class="e2">Дэвид Баррон, Марк Блэйни, Гари Хэмилтон, ...</a>
+                <a class="e2">Джеффри Холл</a>
+                <a class="e2">Дэвид Хиршфелдер</a>
+              </div>
+            </div>
+            <section class="right-int">
+              <div class="info_right">
+                <p class="e1">Художник: </p>
+                <p class="e1">Монтаж: </p>
+                <p class="e1">Жанр: </p>
+                <p class="e1">Сборы в мире: </p>
+                <p class="e1">Премьера (мир): </p>
+                <p class="e1">Премьера (РФ): </p>
+                <p class="e1">Возраст: </p>
+                <p class="e1">Время: </p>
+              </div>
+
+              <div class="info_left">
+                <a class="e3">Майкл Картер</a>
+                <a class="e3">Роберт Лаутер</a>
+                <a class="e3">Триллер, ...</a>
+                <a class="e3">$12 808</a>
+                <a class="e3">1 марта 2020</a>
+                <a class="e3">14 мая 2020</a>
+                <a class="e3">16+</a>
+                <a class="e3">106 мин. / 01:46</a>
+              </div>
+            </section>
+          </div>
+        </div>
+      </main>
+      <!-- --------------------------------------------------------------- -->
+      <main>
+        <div class="div">
+          <div class="sep-1">
+            <img src="/assets/photo-v9d1Ob5u.png" alt="">
+            <div class="w1">
+              <h1 class="text-w2">Фрэнсис Аннан</h1>
+              <p class="x3">Francis Annan</p>
+              <p class="actor">Режисёр</p>
+            </div>
+
+            <img src="/assets/photo-v9d1Ob5u.png" alt="">
+            <div class="w2">
+              <h1 class="text-w2">Фрэнсис Аннан</h1>
+              <p class="x3">Francis Annan</p>
+              <p class="actor">Режисёр</p>
+            </div>
+            <div class="w3">
+              <h1 class="w3-text">Производство:</h1>
+              <a href="#" class="wf1">1.Arclight Films</a>
+              <a href="#" class="wf1">2.Beagle Pug Films</a>
+              <a href="#" class="wf1">3.Footprint Films</a>
+            </div>
+            <div class="w4">
+              <h1 class="w3-text">Спецэффекты:</h1>
+              <a href="#" class="wf1">1.Particular Crowd</a>
+              <a href="#" class="wf1">2.Premiere Picture</a>
+              <a href="#" class="wf1">3.Spier Films</a>
+
+            </div>
+          </div>
+          <div class="sep-2">
+            <h1 class="w3-text">Студия дубляжа:</h1>
+            <a class="wf1" href="#">1.Пифагор</a>
+          </div>
+        </div>
+    </div>
+
+  </main>
+
+  </main>
+
+  <main>
+    <div class="containetr">
+      <div class="roles">
+        <div class="headek">
+          <h2 class="ui">В главных ролях:</h2>
+          <p class="one">Все актёры <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABsAAAAPCAYAAAAVk7TYAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAOdEVYdFNvZnR3YXJlAEZpZ21hnrGWYwAAAG5JREFUeAHtkUENgDAQBJekApCAhEpAAhKKAiSAEyRgCQdIOLZJE/jwonuvTjLJPS6ZxwKVMLNIL7pCDSOjPbgEUwvKg4HHDh0nHejGDrqchROBztCx0FhuXSfv9NosQUUL/QlNLqES6+mRo18/N/VItfZn4p+cAAAAAElFTkSuQmCC" alt=""></p>
+        </div>
+
+        <div class="actors">
+          <div class="actor1">
+            <img src="/assets/Rectangle%2013-DVyQUSDg.png" alt="">
+            <h1 class="text-w">Дэниэл Рэдклифф</h1>
+            <p class="x">Daniel Radcliffe</p>
+            <p class="act">Тим Дженкин</p>
+          </div>
+          <div class="actor1">
+            <img src="/assets/Rectangle%2014-kQQSxriu.png" alt="">
+            <h1 class="text-w">Даниэль Уэббер</h1>
+            <p class="x">Daniel Webber</p>
+            <p class="act">Стивен Ли</p>
+          </div>
+          <div class="actor1">
+            <img src="/assets/Rectangle%2015-DBI9Ix_t.png" alt="">
+            <h1 class="text-w">Иэн Харт</h1>
+            <p class="x">Ian Hart</p>
+            <p class="act">Денис Гольдберг</p>
+          </div>
+
+          <div class="actor1">
+            <img src="/assets/Rectangle%2016-BI_W2igp.png" alt="">
+            <h1 class="text-w">Марк Леонард Винтер</h1>
+            <p class="x">Mark Leonard Winter</p>
+            <p class="act">Леонард Фонтейн</p>
+          </div>
+          <div class="actor1">
+            <img src="/assets/Rectangle%2017-tmXeNcQf.png" alt="">
+            <h1 class="text-w">Нэйтан Пейдж</h1>
+            <p class="x">Nathan Page</p>
+            <p class="act">Монго</p>
+          </div>
+          <div class="actor1">
+            <img src="/assets/Rectangle%2018-CZ-UgzZJ.png" alt="">
+            <h1 class="text-w">Ратидzo Мамбо</h1>
+            <p class="x">Ratidzo Mampo</p>
+            <p class="act">Женщина</p>
+          </div>
+
+          <div class="actor1">
+            <img src="/assets/Rectangle%2019-B4EtHodN.png" alt="">
+            <h1 class="text-w">Жанетт Кронин</h1>
+            <p class="x">Jeanette Cronin</p>
+            <p class="act">Ещё женщина</p>
+          </div>
+          <div class="actor1">
+            <img src="/assets/Rectangle%2020-m-Oaenou.png" alt="">
+            <h1 class="text-w">Дэниэл Адам Туоминен</h1>
+            <p class="x">Adam Tuominen</p>
+            <p class="act">Тим Дженкин</p>
+          </div>
+          <div class="actor1">
+            <img src="/assets/Rectangle%2021-3WC8pe2o.png" alt="">
+            <h1 class="text-w">Адам Овадия</h1>
+            <p class="x">Adam Ovadia</p>
+            <p class="act">Ван Задельхофф</p>
+          </div>
+          <div class="actor1">
+            <img src="/assets/Rectangle%2022-CLTDxUJP.png" alt="">
+            <h1 class="text-w">Стивен Хантер</h1>
+            <p class="x">Steven Hunter</p>
+            <p class="act">Мужчина</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <nav class="top-nav">
+    <ul>
+      <li>Premieres</li>
+      <li class="active">Trailers</li>
+      <li>Reviews</li>
+      <li>Studios</li>
+      <li>Quotes</li>
+      <li>Sequels</li>
+      <li>Posters</li>
+      <li>Awards</li>
+    </ul>
+  </nav>
+
+  <div class="video-section">
+    <div class="header-row">
+      <h1>Movie Trailers</h1>
+      <a href="#" class="all-trailers">All trailers &rarr;</a>
+    </div>
+
+    <div class="video-container">
+      <div class="video-placeholder">
+        <div class="play-button"></div>
+      </div>
+
+      <div class="video-footer">
+        <div class="footer-left">
+          <h2>Escape from Pretoria</h2>
+          <div class="social-icons">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALMAAAARCAYAAACWwJ0WAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAOdEVYdFNvZnR3YXJlAEZpZ21hnrGWYwAABLJJREFUeAHtWl1yIjcQ7tZgVx7ZE5jcwDlB8AkWn2DxWyplPFAp2LwZHmPXFmC8qX2z9wT2ngBuEHyC4BPErzFIna/nB2MMDuX90bDFV+WSRtKUNdKn7q9bEG3gFb+8bReq1XaeNvhsMH0nUFIs6/vwR21EGcNRo3csJFVUIyKLyOD8NNyjDV6MHK05juq9UFiaJLTUulUaZyMU3d7JUYcygITITVojJHPexTrfjY1tqYFQA5IlQ5FTF2d/oJI4upswDdPJHb5tF5mpoHVrafjnaW2YvpT26TvnJ7Vr8oRK/aws7Kpi3X4Oc+x0anfzY6Lv26IScdA+apz/c3Zy+JE8wwmV+MEnXpPYT/CRd+QRlXq3PzbuYBE5w8ZZ28VeJPLlWxKUK43uyBDr3tcoI8jZraBEji50bbecDFBEro4lCHEKS1o39NBexWm0EvTRh++SEelmeIIQh5hbs/euNlg6Zjs4RnHrHLUM2zLq3snMDAuXAN5in7IA5iJI2seBb84e+F/r7V2HbV/wAnggryhDyAXGDkDO+AkfpJZMLZxY2+UgKM2/MLGmySYZTtQkj1BSTMTdpM+x5HBVXWgctKEj13JibxwHeWE7UOtMGywGNLvuv5C7hJUuMweX5n78aWIg32ThG/DKYZkyhFwHbgWTjz5EGyZbRk9hM5ejkZ37iMNGu8TEb+InGZ2dhN6sXOwh4LJN7J4TydEUoa4je81CRWOCK3F27/27o0E63ut8mYrRg3tor/zeLms5L+W+NZS8QraghiAhddFuB/DQS8bHXjlTiAJAca4FK1zUOjOHEPaX8wMTeTG1bGN2mYq8VXJg3VvvT6dB3vCw3s2ziQ7ngDzDOqwv08WTDhdEbdDQqj29kRnkbUZEXnW80C1lDBGZz6E5EfGr9lVZkd8WczWBi05jFBB8F0T+i5I0EjblMmvpLkiOvGH5+1Eb8Qjtr2kNwNZ6I3IEsS3IsItVh+PwXdEXRJrhwZ5Bs1daL+kzaWNwbw9QRC4bVm6XKZidbJ5oJvUFF/5cXtcLREYssVR6aJKiMPslSQKNTRCH7OnfbHvaptkY8ojeae0S+3qw2ugvLzHTVOWilOWqfdM8swZ9h7+19yE3+gv+1QhaBCfXHCeuqKCRLwi9581C/4uDt/3waMnBTQd9aOc8PuwWXuVnmObCmGwm5FAnXif907z3tP38mUzMtwaCZXi34H/HfY3AH4anBQVwrOVL+57cAFbqCEjiqD8/80J0OxXrZtOfaiu09zzeWoEUYsX+lAZOOr+JGL1A2TGGbu7JdR7lzXEAkQrzfuup807rWZjPLHT/hUyo0nLJkOvMpBPn8OQGUN0NSDFQUmCVoTd5Smq1LujbmxIaUS+sedGbdcFhMmRU5w/T+aEoLxoKIr/WQ0kbLIWmZXFxdsczez4LeLyPuXtXpYxi4XX2c6RI+n6kDCDJwqi02EEeeeEtWnRTOTFFVN9MjMvEvLOGiMTbudBGgdRTREaAXdfnbe8qWPsfGsXSArJIpADiLrEoPIQebPnM484iqzIjWssJ7ZIxO3h8xeRG4zENPnSy90OtRfhufjW3Tqg0utMUYu8k3HiLDTbY4DH+AzigchvNT/kmAAAAAElFTkSuQmCC" alt="">
+          </div>
+        </div>
+        <div class="footer-right">
+          <div class="foot">
+            <div class="rate"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABEAAAAWCAYAAAAmaHdCAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAOdEVYdFNvZnR3YXJlAEZpZ21hnrGWYwAAAMBJREFUeAHdlMENwjAMRe2KexkhG8AIYYOMwCawCd2AMgErsAFsQDcwtgCptVylqXvqk9xKSfzzrSQGUBBRoi9vjgvHFkrhpDMNueZyKmNM75xybiyR3QThcXjHQDZFTqKxpkPEDgpcPA0X91zu5i/AP1kcLCc8f7TGOR7s8iUCp9+dmEtE+YKPWwV+6iWcpPWUI8d8APIRRWmJcsDjpPGKtH0jc8updTnSuRqyX7CFvLN9XwOVoExKAwowTqv7ywcz0ayf9McrnQAAAABJRU5ErkJggg==" alt=""> </div>
+            <div class="rate"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAOdEVYdFNvZnR3YXJlAEZpZ21hnrGWYwAAAP1JREFUeAHtluENwiAQhR+NA+gGbKAjdAPdoHECV3AEN2icwDhBu4HdQDeoG+BhwShCQyunf/ySC5QDXo7e0QIelFIbslaF0b4TWUlWkEmzbupZVyAgkqtxLLWgZ3yr9808WhLjmPU5MycaSU0BBtyISrIcDLhCEkw8hHSmUTMFExMjklOzAyM2ogWYsUI1mLFCbO/GFfra0TX4nLbPKWzHZF5fiueB8ZpsLYS46EuV+gfHf/chBtpgFbhI05aE3tAjcjYRRJFFzpt7xmo6kisSC/nYIzWq+5q+gIHERnR0nlOUwzuq+xeongKqMBAxZLKpNUnWUCLwRPXnZ9wAWxwWskqZEosAAAAASUVORK5CYII=" alt=""> </div>
+          </div>
+          <div class="feet">
+            <p>426</p>
+            <p>74</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+<style>
+        :root {
+            --bg-color: #151922;
+            --card-bg: rgba(255, 255, 255, 0.05);
+            --active-blue: #2e4482;
+            --text-main: #ffffff;
+            --text-dim: #8e95a5;
+            --award-green: #4ade80;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif;
+            padding: 40px;
+            margin: 0;
+        }
+
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .section-header h2 {
+            font-size: 28px;
+            margin: 0;
+        }
+
+        .all-link {
+            color: var(--text-main);
+            text-decoration: none;
+            font-size: 14px;
+            opacity: 0.7;
+        }
+
+        .awards-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            margin-bottom: 50px;
+        }
+
+        .award-card {
+            background: var(--card-bg);
+            border-radius: 6px;
+            padding: 15px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .award-card.active {
+            background: var(--active-blue);
+        }
+
+        .statue-icon {
+            font-size: 30px;
+            filter: drop-shadow(0 0 5px gold);
+        }
+
+        .award-text h4 { margin: 0; font-size: 14px; }
+        .award-text p { margin: 4px 0; font-size: 12px; color: var(--award-green); }
+        .award-text span { font-size: 11px; color: var(--text-dim); }
+
+        .poster-subtitle {
+            color: var(--text-dim);
+            margin-top: -15px;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+
+        .poster-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .poster {
+            width: 100%;
+            aspect-ratio: 2/3;
+            background-color: #252a34;
+            border-radius: 8px;
+            position: relative;
+            overflow: hidden;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .poster.overlay::after {
+            content: "+2";
+            position: absolute;
+            inset: 0;
+            background: rgba(46, 68, 130, 0.8);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        .p1 { background: linear-gradient(to bottom, #444, #111); }
+        .p2 { background: linear-gradient(to bottom, #555, #222); }
+        .p3 { background: linear-gradient(to bottom, #333, #000); }
+    </style>
+</head>
+<body>
+
+    <div class="section-header">
+        <h2>Awards</h2>
+        <a href="#" class="all-link">All awards &rarr;</a>
+    </div>
+
+    <div class="awards-container">
+        <div class="award-card active">
+            <div class="statue-icon"><img src="/assets/awardOscar%201-I33ntHoQ.png" alt=""></div>
+            <div class="award-text">
+                <h4>Oscar</h4>
+                <p>Best Actor</p>
+                <span>2020</span>
+            </div>
+        </div>
+        <div class="award-card">
+            <div class="statue-icon" style="opacity: 0.5;"><img src="/assets/awardGoldenGlobe%201-Dq_UU6_S.png" alt=""></div>
+            <div class="award-text">
+                <h4>Golden Globe</h4>
+                <p>Best Actor</p>
+                <span>2020</span>
+            </div>
+        </div>
+        <div class="award-card" style="opacity: 0.4;">
+            <div class="statue-icon"><img src="/assets/2%2043-BmelaPV3.png" alt=""></div>
+            <div class="award-text">
+                <h4>BAFTA</h4>
+                <p>Best Actor</p>
+                <span>2020</span>
+            </div>
+        </div>
+        <div class="award-card" style="opacity: 0.4;">
+            <div class="statue-icon"><img src="/assets/2%2043-BmelaPV3.png" alt=""></div>
+            <div class="award-text">
+                <h4>SAG Awards</h4>
+                <p>Best Ensemble</p>
+                <span>2020</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-header">
+        <h2>Movie Posters</h2>
+        <a href="#" class="all-link">All posters &rarr;</a>
+    </div>
+    <div class="poster-subtitle">Escape from Pretoria</div>
+
+    <div class="poster-grid">
+        <div class="poster p1"><img src="/assets/1-uQ9wJhSF.png" alt=""></div>
+        <div class="poster p2"><img src="/assets/2-D-fj8ODa.png" alt=""></div>
+        <div class="poster p3"><img src="/assets/3-Cz3s-DeB.png" alt=""></div>
+        <div class="poster p1 overlay"><img src="/assets/3-Cz3s-DeB.png" alt=""></div>
+    </div>
+    
+<div class="gallery-container">
+    <div class="header">
+        <div class="title-group">
+            <h1>Кадры из фильма</h1>
+            <p>Побег из Претории</p>
+        </div>
+        <a href="#" class="all-posters">Все постеры &rarr;</a>
+    </div>
+
+    <div class="grid-layout">
+        <div class="item item-1">
+            <img src="/assets/photo-1-CODvHvdu.png" alt="Prisoners">
+        </div>
+        
+        <div class="item item-2">
+            <img src="/assets/photo-2--NndrEqf.png" alt="Working">
+        </div>
+
+        <div class="item item-3">
+            <img src="/assets/photo-3-seVv-_ov.png" alt="Daniel Radcliffe">
+        </div>
+
+        <div class="item item-4">
+            <img src="/assets/photo-4-CycrwRzQ.png" alt="Profile">
+        </div>
+
+        <div class="item item-5">
+            <img src="/assets/photo-5-C_u-jnuE.png" alt="Locksmithing">
+        </div>
+
+        <div class="item item-6 overlay-item">
+            <img src="/assets/photo-6-DBkiS6pZ.png" alt="Cell">
+            <div class="overlay">+2</div>
+        </div>
+    </div>
+</div>
+
+<main class="container">
+        <section class="movie-section">
+            <h2 class="section-title">Сиквелы и приквелы</h2>
+<div class="movie-grid">
+    <div class="movie-card">
+        <div class="poster-container">
+            <img src="/assets/toy-world-9leCp0sL.png" alt="Toy Story 4">
+            <span class="badge type">Сиквел</span>
+            <span class="badge rating">7.80</span>
+        </div>
+        <h3>История игрушек 4</h3>
+        <p>Мультфильм, фэнтези, комедия...</p>
+    </div>
+
+    <div class="movie-card">
+        <div class="poster-container">
+            <img src="/assets/joker-ApovWuam.png" alt="Joker">
+            <span class="badge type">Сиквел</span>
+            <span class="badge rating">8.50</span>
+        </div>
+        <h3>Джокер</h3>
+        <p>Триллер, драма, криминал</p>
+    </div>
+
+    <div class="movie-card">
+        <div class="poster-container">
+            <img src="/assets/addic-DjhUnnwM.png" alt="Midsommar">
+            <span class="badge type">Сиквел</span>
+            <span class="badge rating">7.10</span>
+        </div>
+        <h3>Солнцестояние</h3>
+        <p>Ужасы, триллер, драма</p>
+    </div>
+
+    <div class="movie-card">
+        <div class="poster-container">
+            <img src="/assets/holiwood-CK13Mjng.png" alt="Hollywood">
+            <span class="badge type" style="background: #4c51bf;">Приквел</span>
+            <span class="badge rating">7.70</span>
+        </div>
+        <h3>Однажды в... Голливуде</h3>
+        <p>Драма, комедия</p>
+    </div>
+</div>
+            <div class="pagination">
+                <button>&larr;</button> <span>1/2</span> <button>&rarr;</button>
+            </div>
+        </section>
+
+        <section class="quotes-section">
+            <h2 class="section-title">Цитаты из фильма</h2>
+            <div class="quote-box">
+                <p>"Принимая во внимание показатели успешности, высококачественный прототип будущего проекта..."</p>
+                <span class="quote-author">Слова отца</span>
+            </div>
+            <div class="quote-box">
+                <p>"Мы вынуждены отталкиваться от того, что постоянное информационно-пропагандистское обеспечение..."</p>
+                <span class="quote-author">Слова странного человека</span>
+            </div>
+        </section>
+
+        <section class="movie-section">
+            <h2 class="section-title">Похожие фильмы</h2>
+<div class="movie-grid">
+    <div class="movie-card">
+        <div class="poster-container">
+            <img src="/assets/Harry-DdECaMDk.png" alt="">
+        </div>
+        <h3 class="title-card">Гарри Поттер и философский камень</h3>
+        <p class="yellow">Фэнтези, приключения, семейный, ...</p>
+    </div>
+
+    <div class="movie-card">
+        <div class="poster-container">
+            <img src="/assets/Harry-2-Y2US_SVx.png" alt="">
+        </div>
+        <h3 class="title-card">Гарри Поттер и Тайная комната</h3>
+        <p class="yellow">Фэнтези, приключения, семейный, ...</p>
+    </div>
+
+    <div class="movie-card">
+        <div class="poster-container">
+            <img src="/assets/Harry-3-5J0vEz0g.png" alt="">
+        </div>
+        <h3 class="title-card">Гарри Поттер и узник Азкабана</h3>
+        <p class="yellow">Фэнтези, приключения, семейный, ...</p>
+    </div>
+
+    <div class="movie-card">
+        <div class="poster-container">
+            <img src="/assets/Harry-4-sob2rVbs.png" alt="">
+            <span class="badge type" style="background: #4c51bf;">Приквел</span>
+        </div>
+        <h3 class="title-card">Гарри Поттер и Кубок огня</h3>
+        <p class="yellow">Фэнтези, приключения, семейный, ...</p>
+    </div>
+</div>
+             <div class="pagination">
+                <button>&larr;</button> <span>1/2</span> <button>&rarr;</button>
+            </div>
+        </section>
+    </main>
+
+<div class="stats-bar">
+    <div class="stat-item">Всего <span class="count blue">35</span></div>
+    <div class="stat-item">Положительных <span class="count green">32</span></div>
+    <div class="stat-item">Отрицательных <span class="count red">3</span></div>
+    <div class="stat-item">Нейтральных <span class="count yellow">5</span></div>
+    <div class="stat-item">Процент <span class="count green">87%</span></div>
+</div>
+</body>
+
+</html>
